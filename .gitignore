@@ -1,0 +1,68 @@
+# .gitignore - Smart Energy Lader
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Streamlit
+.streamlit/
+
+# Models and data (too large for git)
+models/*.pkl
+models/*.pt
+data/
+*.csv
+*.xlsx
+
+# Logs
+logs/
+*.log
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# TensorBoard
+runs/
+tb_logs/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Documentation build
+docs/_build/
+docs/.doctrees/
+
+# Environment variables
+.env
+.env.local
